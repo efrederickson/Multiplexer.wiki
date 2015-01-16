@@ -43,7 +43,10 @@ Step 4: The constructor. Just add this...
 %ctor
 {
     CHECK_FOR_REACHAPP;
-    IF_REACHAPP %init(ReachAppDoesExist);
+    IF_REACHAPP {
+        %init(ReachAppDoesExist);
+        [[%c(RADefaultWidgetSection) sharedDefaultWidgetSection] addWidget:[[%c(some_widget) alloc] init]];
+    }
     ...
 }
 ```
