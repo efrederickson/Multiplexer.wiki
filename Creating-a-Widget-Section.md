@@ -67,4 +67,4 @@ First, read how to [create a widget](https://github.com/mlnlover11/ReachApp/wiki
 ***
 Other notes
 
-1. You can override the sort order of the sections by overriding the `-(NSInteger) sortOrder;` method. By default it is `10` and the default app chooser sections range from `1-3`. 
+1. You can override the sort order (where in the Reachability view it shows - above or below other sections) of the sections by overriding the `-(NSInteger) sortOrder;` method. By default it is `10` and the default app chooser sections range from `1-3`. 
