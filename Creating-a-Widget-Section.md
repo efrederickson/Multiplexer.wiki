@@ -51,6 +51,7 @@ First, read how to [create a widget](https://github.com/mlnlover11/ReachApp/wiki
  - The `displayName` and `identifier` methods must be overridden or they will throw exceptions at runtime. 
  - Overriding `addWidget:` allows you to do something else with the passed in `RAWidget*` if you want to. 
  - in the `viewForFrame:preferredIconSize:iconsThatFitPerLine:spacing:` method, if you return `nil` then the section is hidden. Sometimes doing that instead of some complicated checks in the `enabled` method can speed up loading time (See the `RAFavoriteAppsWidget.xm` file for an example of this). 
+- The `height` of the frame is arbitrary and irrelevant - you can resize the height to anything you want. 
 
 4. Registering your section
 
