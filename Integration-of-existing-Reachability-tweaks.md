@@ -47,6 +47,9 @@ Step 4: The constructor. Just add this...
         %init(ReachAppDoesExist);
         [[%c(RADefaultWidgetSection) sharedDefaultWidgetSection] addWidget:[[%c(some_widget) alloc] init]];
     }
+    else {
+        %init(actual_hooks);
+    }
     ...
 }
 ```
