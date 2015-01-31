@@ -69,3 +69,5 @@ First, read how to [create a widget](https://github.com/mlnlover11/ReachApp/wiki
 Other notes
 
 1. You can override the sort order (where in the Reachability view it shows - above or below other sections) of the sections by overriding the `-(NSInteger) sortOrder;` method. By default it is `10` and the default app chooser sections range from `1-3`. 
+
+2. You can override `-(BOOL)showTitle` to determine whether or not your section should show the title or not... It's best to leave the title on unless you have a good reason for having it off.
